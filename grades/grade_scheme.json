@@ -1,0 +1,16 @@
+{ "week" : 12 ,
+  "questions" : [
+    {
+      "question" : 1,
+      "java_file": "Question_1_Print_List_Of_Numbers",
+      "test_files": ["week_2.Question_1_PrintListOfNumbers_Test"],
+      "points": 10
+    },
+    {
+      "question" : 2,
+      "java_file": "Question_2_Tip_Amount_Calculator",
+      "test_files": ["week_2.Question_2_Tip_Amount_Calculator_Test"],
+      "points": 10
+    }
+  ]
+}
