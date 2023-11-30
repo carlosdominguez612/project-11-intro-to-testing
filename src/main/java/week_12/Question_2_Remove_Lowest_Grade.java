@@ -7,17 +7,7 @@ import java.util.List;
 import static input.InputUtils.intInput;
 import static input.InputUtils.yesNoInput;
 
-/**
- *
- Write a program that prints a list of numbers, for example all the numbers between 1 and 10.
- 
- Your loop should be in the printNumbers method. Use the method's `from` and `to`
- parameters in your code.
- 
- Your method should work for any to and from numbers, not just 1 and 10.
- Make sure you use the method's parameters.
- 
- */
+
 public class Question_2_Remove_Lowest_Grade {
 
     public static void main(String[] args) {
