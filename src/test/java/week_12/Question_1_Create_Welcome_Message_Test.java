@@ -11,7 +11,7 @@ public class Question_1_Create_Welcome_Message_Test {
     public void testCreateWelcomeMessage() {
 
         // Arrange: create data the test might need, do any other setup
-        String exampleName = "Bob";  // an example name class
+        String exampleName = "Bob";  // an example name
 
         // Action: call the method to test, save result
         String welcomeMessage = createWelcomeMessage(exampleName);
