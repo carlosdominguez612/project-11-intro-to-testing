@@ -19,8 +19,9 @@ public class Question_1_Create_Welcome_Message_Test {
         // Assert: is the result correct?
         // Expect the result to be "Welcome Bob!"
         String expectedWelcomeMessage = "Welcome Bob!";
-        assertEquals(welcomeMessage, expectedWelcomeMessage);
 
+        // First argument = expected value, second argument = actual value
+        assertEquals(expectedWelcomeMessage, welcomeMessage);
     }
 
     // TODO create a new test to check that createWelcomeMessage
