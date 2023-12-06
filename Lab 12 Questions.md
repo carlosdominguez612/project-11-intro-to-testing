@@ -1,17 +1,26 @@
 # Lab 12 
 
-### Question 1, Is This Class an ITEC Class?
+### Question 1, Welcome Message
 
-In Question_1_Is_Class_An_ITEC_Class.java, complete the `isITECClass` method. 
+In Question_1_Create_Welcome_Message.java, complete the `createWelcomeMessage` method. 
 
-This method should check if a String class identifier starts with "ITEC" and return true if it does.
-Otherwise, return false.
+This method should create and return a message welcoming a user. 
 
-In Question_1_Question_1_Is_Class_An_ITEC_Class_Test.java, review the structure of the existing test.
+If the method is called with an empty String, return "No name entered"
 
-Create a new test that checks if the method is called with class identifier that doesn't start with "ITEC", it returns false.
+In Question_1_Create_Welcome_Message_Test.java, review the structure of the existing test.
 
-### Question 2, Removing The Lowest Quiz Score
+Create a new test method to check that the method returns the correct value when called with an empty String. 
+
+
+### Question 2, Total Price 
+
+Review the code in Question_2_Total_Price.
+
+In Question_2_Total_PriceTest, finish the test that checks the `calculateTotalPrice` method. 
+
+
+### Optional Question 3, Removing The Lowest Quiz Score
 
 Imagine a class removes the lowest quiz score from grade calculations. 
 
