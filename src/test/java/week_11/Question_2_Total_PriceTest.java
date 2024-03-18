@@ -1,9 +1,6 @@
-package week_12;
+package week_11;
 
 import org.junit.Test;
-
-import static org.junit.Assert.*;
-import static week_12.Question_2_Total_Price.calculateTotalPrice;
 
 public class Question_2_Total_PriceTest {
 

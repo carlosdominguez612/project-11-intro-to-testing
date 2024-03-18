@@ -1,9 +1,9 @@
-package week_12;
+package week_11;
 
 import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;
-import static week_12.Question_1_Create_Welcome_Message.createWelcomeMessage;
+import static week_11.Question_1_Create_Welcome_Message.createWelcomeMessage;
 
 public class Question_1_Create_Welcome_Message_Test {
 

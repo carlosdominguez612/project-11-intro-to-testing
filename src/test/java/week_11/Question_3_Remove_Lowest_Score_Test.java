@@ -1,11 +1,11 @@
-package week_12;
+package week_11;
 
 import org.junit.Test;
 import static org.junit.Assert.assertEquals;
 
 import java.util.List;
 
-import static week_12.Question_3_Remove_Lowest_Score.gradesWithoutLowestScore;
+import static week_11.Question_3_Remove_Lowest_Score.gradesWithoutLowestScore;
 
 public class Question_3_Remove_Lowest_Score_Test {
 

@@ -1,4 +1,4 @@
-## Java Lab 12
+## Java Lab 11 - Writing your own unit tests
 
 Instructions:
 
