@@ -22,7 +22,7 @@ public class Question_3_Remove_Lowest_Score_Test {
     // AND not modify the original ist.
 
     @Test
-    public void removeLowestScore(){
+    public void removeLowestScore() {
 
         // Arrange - create an example list
         List<Integer> scores = List.of(5, 9, 4, 5);
@@ -40,6 +40,23 @@ public class Question_3_Remove_Lowest_Score_Test {
         List<Integer> originalScores = List.of(5, 9, 4, 5);
         assertEquals(originalScores, scores);
 
+    }
+
+    @Test
+    public void emptyList() {
+        // Arrange - create an example list
+        List<Integer> scores = List.of(20);
+
+        // Action - call method
+        List<Integer> listWithoutLowest = gradesWithoutLowestScore(scores);
+
+        // Assert - check results
+        List<Integer> expectedListWithoutLowest = null;
+        assertEquals(expectedListWithoutLowest, listWithoutLowest);
+
+        // Verify the original list is not modified
+        List<Integer> originalScores = List.of(20);
+        assertEquals(originalScores, scores);
     }
 
 }

@@ -31,9 +31,12 @@ public class Question_3_Remove_Lowest_Score {
 
         List<Integer> quizScoresWithoutLowest = gradesWithoutLowestScore(quizScores);
 
-        System.out.println("Your quiz scores are: "+ quizScores);
-        System.out.println("Your quiz scores with the lowest score removed are: " + quizScoresWithoutLowest);
-
+        if (quizScoresWithoutLowest.isEmpty()) {
+            System.out.println("One score was entered. One score was removed. No record of scores.");
+        } else {
+            System.out.println("Your quiz scores are: " + quizScores);
+            System.out.println("Your quiz scores with the lowest score removed are: " + quizScoresWithoutLowest);
+        }
     }
 
     public static List<Integer> gradesWithoutLowestScore(List<Integer> scores) {
@@ -46,7 +49,7 @@ public class Question_3_Remove_Lowest_Score {
         // Make a copy of the scores list
         List<Integer> scoresCopy = new ArrayList<>(scores);
         // Remove the lowest score value, this removes the first instance if there are joint lowest scores
-        scoresCopy.remove(lowestScore);
+        scoresCopy.remove(Integer.valueOf(lowestScore));
         // Return the copy, with the lowest score removed
         return scoresCopy;
     }
