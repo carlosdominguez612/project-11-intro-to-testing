@@ -51,7 +51,12 @@ public class Question_3_Remove_Lowest_Score {
         // Remove the lowest score value, this removes the first instance if there are joint lowest scores
         scoresCopy.remove(Integer.valueOf(lowestScore));
         // Return the copy, with the lowest score removed
-        return scoresCopy;
+
+        if (scoresCopy.isEmpty()) {
+            return Collections.emptyList();
+        } else {
+            return scoresCopy;
+        }
     }
 
 }

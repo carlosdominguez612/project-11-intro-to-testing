@@ -3,6 +3,7 @@ package week_11;
 import org.junit.Test;
 import static org.junit.Assert.assertEquals;
 
+import java.util.Collections;
 import java.util.List;
 
 import static week_11.Question_3_Remove_Lowest_Score.gradesWithoutLowestScore;
@@ -51,7 +52,7 @@ public class Question_3_Remove_Lowest_Score_Test {
         List<Integer> listWithoutLowest = gradesWithoutLowestScore(scores);
 
         // Assert - check results
-        List<Integer> expectedListWithoutLowest = null;
+        List<Integer> expectedListWithoutLowest = Collections.emptyList();
         assertEquals(expectedListWithoutLowest, listWithoutLowest);
 
         // Verify the original list is not modified
