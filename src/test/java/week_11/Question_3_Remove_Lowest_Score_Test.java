@@ -10,8 +10,6 @@ import static week_11.Question_3_Remove_Lowest_Score.gradesWithoutLowestScore;
 
 public class Question_3_Remove_Lowest_Score_Test {
 
-    // TODO write some more tests to check the behavior of gradesWithoutLowestScore
-
     // For example, does it remove the lowest score?
     // What if there are two equal lowest scores?
     // What if the list is empty?
