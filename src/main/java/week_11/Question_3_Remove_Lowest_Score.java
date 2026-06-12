@@ -18,6 +18,7 @@ public class Question_3_Remove_Lowest_Score {
         // list with the lowest score removed. If there are joint lowest scores,
         // remove the first instance of that score from the list.
         // Don't modify the original list of scores.
+        // input
 
         List<Integer> quizScores = new ArrayList<>();  // an empty list for quiz scores
         while (true) {
